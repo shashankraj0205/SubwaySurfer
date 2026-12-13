@@ -1,0 +1,6 @@
+{
+  "name": "RepoClone",
+  "description": "Clone public GitHub repositories, browse source files, inspect commit history, download archives, and generate tailored Git CLI commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
